@@ -1,0 +1,127 @@
+{
+  "version": 2,
+  "intervalMinutes": 30,
+  "whitelist": [
+    "com.meizu.notepaper",
+    "com.android.email",
+    "com.tencent.mm",
+    "com.meizu.flyme.calculator",
+    "com.meizu.flyme.find",
+    "com.android.dialer",
+    "com.gaijingames.wtx",
+    "com.android.alarmclock",
+    "com.meizu.flyme.toolbox",
+    "com.meizu.filemanager",
+    "com.meizu.media.camera",
+    "com.ss.android.yumme.video",
+    "com.android.browser",
+    "com.example.dblock",
+    "com.flyme.sceneengine",
+    "com.autonavi.minimap",
+    "com.meizu.media.gallery",
+    "cn.wps.moffice_eng",
+    "com.meizu.customizecenter",
+    "com.android.mms",
+    "com.tencent.mf.uam",
+    "com.meizu.flyme.weather",
+    "com.gaijingames.wtm",
+    "com.meizu.net.pedometer",
+    "com.flyme.scanner",
+    "com.android.calendar",
+    "com.baidu.homework",
+    "com.meizu.sceneinfo",
+    "com.aitutor.hippo",
+    "com.android.soundrecorder"
+  ],
+  "allowRules": {
+    "com.gh.gamecenter": [
+      {
+        "days": 31,
+        "minutes": 3
+      },
+      {
+        "days": 96,
+        "minutes": 10
+      }
+    ],
+    "com.ss.android.yumme.video": [
+      {
+        "days": 31,
+        "minutes": 10
+      },
+      {
+        "days": 96,
+        "minutes": 10
+      }
+    ],
+    "com.tencent.mf.uam": [
+      {
+        "days": 31,
+        "minutes": 10
+      },
+      {
+        "days": 96,
+        "minutes": 60
+      }
+    ],
+    "com.gaijingames.wtm": [
+      {
+        "days": 31,
+        "minutes": 10
+      },
+      {
+        "days": 96,
+        "minutes": 60
+      }
+    ],
+    "com.gaijingames.wtx": [
+      {
+        "days": 31,
+        "minutes": 1
+      },
+      {
+        "days": 96,
+        "minutes": 30
+      }
+    ]
+  },
+  "timeRules": {
+    "com.ss.android.yumme.video": [
+      {
+        "days": 127,
+        "start": 1200,
+        "end": 540
+      }
+    ],
+    "com.gaijingames.wtm": [
+      {
+        "days": 79,
+        "start": 1260,
+        "end": 480
+      },
+      {
+        "days": 48,
+        "start": 1320,
+        "end": 420
+      }
+    ],
+    "com.tencent.mf.uam": [
+      {
+        "days": 127,
+        "start": 1320,
+        "end": 480
+      }
+    ],
+    "com.gaijingames.wtx": [
+      {
+        "days": 127,
+        "start": 1200,
+        "end": 540
+      }
+    ]
+  },
+  "installBlock": true,
+  "antiBypass": false,
+  "showLauncherIcon": false,
+  "freezeRules": []
+}
