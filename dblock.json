@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "intervalMinutes": 30,
   "whitelist": [
     "com.meizu.notepaper",
@@ -132,7 +132,13 @@
       }
     ]
   },
-  "freezeRules": [],
+  "freezeRules": [
+    {
+      "days": 127,
+      "start": 1260,
+      "end": 540
+    }
+  ],
   "installBlock": true,
   "antiBypass": false,
   "showLauncherIcon": false
