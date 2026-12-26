@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "intervalMinutes": 30,
   "whitelist": [
     "com.meizu.notepaper",
@@ -83,6 +83,16 @@
         "days": 96,
         "minutes": 30
       }
+    ],
+    "com.android.browser": [
+      {
+        "days": 31,
+        "minutes": 10
+      },
+      {
+        "days": 96,
+        "minutes": 120
+      }
     ]
   },
   "timeRules": {
@@ -120,8 +130,8 @@
       }
     ]
   },
+  "freezeRules": [],
   "installBlock": true,
   "antiBypass": false,
-  "showLauncherIcon": false,
-  "freezeRules": []
+  "showLauncherIcon": false
 }
