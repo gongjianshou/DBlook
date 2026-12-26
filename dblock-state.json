@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-26 21:31:51",
+  "updatedAt": "2026-12-26 21:32:59",
   "config": {
     "version": 4,
     "intervalMinutes": 30,
@@ -137,7 +137,13 @@
         }
       ]
     },
-    "freezeRules": [],
+    "freezeRules": [
+      {
+        "days": 127,
+        "start": 1260,
+        "end": 540
+      }
+    ],
     "installBlock": true,
     "antiBypass": false,
     "showLauncherIcon": false
