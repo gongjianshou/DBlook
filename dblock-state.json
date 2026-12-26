@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-12 16:23:11",
+  "updatedAt": "2026-12-26 13:51:59",
   "config": {
     "version": 2,
     "intervalMinutes": 30,
@@ -23,12 +23,14 @@
       "com.example.dblock",
       "com.flyme.sceneengine",
       "com.autonavi.minimap",
+      "com.android.contacts",
       "com.meizu.media.gallery",
       "cn.wps.moffice_eng",
       "com.meizu.customizecenter",
       "com.android.mms",
       "com.tencent.mf.uam",
       "com.meizu.flyme.weather",
+      "com.google.android.dialer",
       "com.gaijingames.wtm",
       "com.meizu.net.pedometer",
       "com.flyme.scanner",
@@ -125,10 +127,10 @@
         }
       ]
     },
+    "freezeRules": [],
     "installBlock": true,
     "antiBypass": false,
-    "showLauncherIcon": false,
-    "freezeRules": []
+    "showLauncherIcon": false
   },
   "apps": [
     {
