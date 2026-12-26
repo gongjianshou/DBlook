@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-26 21:36:03",
+  "updatedAt": "2026-12-26 21:37:20",
   "config": {
     "version": 4,
     "intervalMinutes": 30,
@@ -144,7 +144,7 @@
         "end": 540
       }
     ],
-    "installBlock": true,
+    "installBlock": false,
     "antiBypass": false,
     "showLauncherIcon": false
   },
@@ -305,5 +305,18 @@
       "pkg": "com.autonavi.minimap",
       "name": "高德地图"
     }
-  ]
+  ],
+  "usage": {
+    "com.meizu.flyme.weather": 11,
+    "com.ss.android.yumme.video": 10,
+    "com.tencent.mm": 7,
+    "com.gaijingames.wtm": 60,
+    "com.baidu.homework": 0,
+    "com.example.dblock": 54,
+    "com.android.dialer": 0,
+    "com.android.mms": 17,
+    "com.tencent.mf.uam": 60,
+    "com.gaijingames.wtx": 30
+  },
+  "usageDate": "2026-12-26"
 }
