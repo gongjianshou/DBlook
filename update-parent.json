@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "2.0.2",
-  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-parent-2.0.2.apk",
-  "sha256": "AD8B749C9D88E8D491F8015D72F8DA4EE54B98B1EDE9426E67B149AE5DB7F0A7",
-  "notes": "v2.0.2：修复拉取配置不生效的问题——孩子端上传的状态里带着它当前生效的配置，以前被旧的 dblock.json 覆盖了；现在按版本号取最新（同版本用孩子端现状）。"
+  "versionCode": 7,
+  "versionName": "2.0.3",
+  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-parent-2.0.3.apk",
+  "sha256": "6517056F8EA57ADF80132FC903BE65D631BB89BB6E77BF5C6EEE8F3C652CBF0D",
+  "notes": "v2.0.3：应用使用时间列表显示每个应用今日已用/限额/剩余分钟（数据来自孩子端上传的用量）。"
 }
