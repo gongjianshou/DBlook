@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "2.0.0",
-  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-parent-2.0.0.apk",
-  "sha256": "95819E8088E9C5BFC6793C15AAA63DCC0097EAC684D15682F7F71E27AC459C51",
-  "notes": "v2.0.0：家长端改为原生界面，和孩子端一致；新增全机挂起时段；支持在线更新。"
+  "versionCode": 5,
+  "versionName": "2.0.1",
+  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-parent-2.0.1.apk",
+  "sha256": "FD6707D98C5D780788E4DDF327DAA53FC2D092D3B6927EF5E9A24CC13CA3B68B",
+  "notes": "v2.0.1：修复进入二级页面后看不到返回按钮的问题；返回按钮改为顶部明显的「‹ 返回首页」，并支持系统返回键/手势。"
 }
