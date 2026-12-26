@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "device": "MEIZU 20",
+  "deviceId": "ede0ba5d9505c7ec",
+  "updatedAt": "2026-12-12 16:23:11",
+  "config": {
+    "version": 2,
+    "intervalMinutes": 30,
+    "whitelist": [
+      "com.meizu.notepaper",
+      "com.android.email",
+      "com.tencent.mm",
+      "com.meizu.flyme.calculator",
+      "com.meizu.flyme.find",
+      "com.android.dialer",
+      "com.gaijingames.wtx",
+      "com.android.alarmclock",
+      "com.meizu.flyme.toolbox",
+      "com.meizu.filemanager",
+      "com.meizu.media.camera",
+      "com.ss.android.yumme.video",
+      "com.android.browser",
+      "com.example.dblock",
+      "com.flyme.sceneengine",
+      "com.autonavi.minimap",
+      "com.meizu.media.gallery",
+      "cn.wps.moffice_eng",
+      "com.meizu.customizecenter",
+      "com.android.mms",
+      "com.tencent.mf.uam",
+      "com.meizu.flyme.weather",
+      "com.gaijingames.wtm",
+      "com.meizu.net.pedometer",
+      "com.flyme.scanner",
+      "com.android.calendar",
+      "com.baidu.homework",
+      "com.meizu.sceneinfo",
+      "com.aitutor.hippo",
+      "com.android.soundrecorder"
+    ],
+    "allowRules": {
+      "com.gh.gamecenter": [
+        {
+          "days": 31,
+          "minutes": 3
+        },
+        {
+          "days": 96,
+          "minutes": 10
+        }
+      ],
+      "com.ss.android.yumme.video": [
+        {
+          "days": 31,
+          "minutes": 10
+        },
+        {
+          "days": 96,
+          "minutes": 10
+        }
+      ],
+      "com.tencent.mf.uam": [
+        {
+          "days": 31,
+          "minutes": 10
+        },
+        {
+          "days": 96,
+          "minutes": 60
+        }
+      ],
+      "com.gaijingames.wtm": [
+        {
+          "days": 31,
+          "minutes": 10
+        },
+        {
+          "days": 96,
+          "minutes": 60
+        }
+      ],
+      "com.gaijingames.wtx": [
+        {
+          "days": 31,
+          "minutes": 1
+        },
+        {
+          "days": 96,
+          "minutes": 30
+        }
+      ]
+    },
+    "timeRules": {
+      "com.ss.android.yumme.video": [
+        {
+          "days": 127,
+          "start": 1200,
+          "end": 540
+        }
+      ],
+      "com.gaijingames.wtm": [
+        {
+          "days": 79,
+          "start": 1260,
+          "end": 480
+        },
+        {
+          "days": 48,
+          "start": 1320,
+          "end": 420
+        }
+      ],
+      "com.tencent.mf.uam": [
+        {
+          "days": 127,
+          "start": 1320,
+          "end": 480
+        }
+      ],
+      "com.gaijingames.wtx": [
+        {
+          "days": 127,
+          "start": 1200,
+          "end": 540
+        }
+      ]
+    },
+    "installBlock": true,
+    "antiBypass": false,
+    "showLauncherIcon": false,
+    "freezeRules": []
+  },
+  "apps": [
+    {
+      "pkg": "com.meizu.voiceassistant",
+      "name": "Aicy 助手"
+    },
+    {
+      "pkg": "com.example.dblock",
+      "name": "DBLock"
+    },
+    {
+      "pkg": "com.meizu.mznfcpay",
+      "name": "Flyme Pay"
+    },
+    {
+      "pkg": "com.meizu.smarthome",
+      "name": "lipro 智家"
+    },
+    {
+      "pkg": "com.gaijingames.wtm",
+      "name": "War Thunder Mobile"
+    },
+    {
+      "pkg": "cn.wps.moffice_eng",
+      "name": "WPS Office"
+    },
+    {
+      "pkg": "com.meizu.customizecenter",
+      "name": "主题美化"
+    },
+    {
+      "pkg": "com.baidu.homework",
+      "name": "作业帮"
+    },
+    {
+      "pkg": "com.android.mms",
+      "name": "信息"
+    },
+    {
+      "pkg": "com.aliyun.tongyi",
+      "name": "千问"
+    },
+    {
+      "pkg": "com.meizu.media.gallery",
+      "name": "图库"
+    },
+    {
+      "pkg": "com.flyme.sceneengine",
+      "name": "场景助手"
+    },
+    {
+      "pkg": "com.meizu.flyme.weather",
+      "name": "天气"
+    },
+    {
+      "pkg": "com.meizu.sceneinfo",
+      "name": "家庭守护"
+    },
+    {
+      "pkg": "com.meizu.flyme.toolbox",
+      "name": "工具箱"
+    },
+    {
+      "pkg": "com.meizu.mstore",
+      "name": "应用商店"
+    },
+    {
+      "pkg": "com.android.soundrecorder",
+      "name": "录音机"
+    },
+    {
+      "pkg": "com.tencent.mm",
+      "name": "微信"
+    },
+    {
+      "pkg": "com.smile.gifmaker",
+      "name": "快手"
+    },
+    {
+      "pkg": "com.gaijingames.wtx",
+      "name": "战争雷霆离线版"
+    },
+    {
+      "pkg": "com.flyme.scanner",
+      "name": "扫一扫"
+    },
+    {
+      "pkg": "com.ss.android.yumme.video",
+      "name": "抖音精选"
+    },
+    {
+      "pkg": "com.meizu.datamigration",
+      "name": "换机助手"
+    },
+    {
+      "pkg": "com.meizu.filemanager",
+      "name": "文件管理"
+    },
+    {
+      "pkg": "com.android.calendar",
+      "name": "日历"
+    },
+    {
+      "pkg": "com.android.alarmclock",
+      "name": "时钟"
+    },
+    {
+      "pkg": "com.tencent.mf.uam",
+      "name": "暗区突围"
+    },
+    {
+      "pkg": "com.meizu.flyme.find",
+      "name": "查找"
+    },
+    {
+      "pkg": "com.android.browser",
+      "name": "浏览器"
+    },
+    {
+      "pkg": "com.antgroup.leopard.android",
+      "name": "灵光"
+    },
+    {
+      "pkg": "com.android.dialer",
+      "name": "电话"
+    },
+    {
+      "pkg": "com.meizu.media.camera",
+      "name": "相机"
+    },
+    {
+      "pkg": "com.meizu.notepaper",
+      "name": "笔记"
+    },
+    {
+      "pkg": "com.meizu.net.pedometer",
+      "name": "计步器"
+    },
+    {
+      "pkg": "com.meizu.flyme.calculator",
+      "name": "计算器"
+    },
+    {
+      "pkg": "com.android.settings",
+      "name": "设置"
+    },
+    {
+      "pkg": "com.aitutor.hippo",
+      "name": "豆包爱学"
+    },
+    {
+      "pkg": "com.android.email",
+      "name": "邮件"
+    },
+    {
+      "pkg": "com.autonavi.minimap",
+      "name": "高德地图"
+    }
+  ]
+}
