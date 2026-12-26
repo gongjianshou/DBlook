@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-26 19:50:52",
+  "updatedAt": "2026-12-26 19:51:53",
   "config": {
     "version": 2,
     "intervalMinutes": 30,
@@ -90,6 +90,16 @@
           "days": 96,
           "minutes": 30
         }
+      ],
+      "com.android.browser": [
+        {
+          "days": 31,
+          "minutes": 10
+        },
+        {
+          "days": 96,
+          "minutes": 120
+        }
       ]
     },
     "timeRules": {
@@ -127,7 +137,13 @@
         }
       ]
     },
-    "freezeRules": [],
+    "freezeRules": [
+      {
+        "days": 127,
+        "start": 1200,
+        "end": 540
+      }
+    ],
     "installBlock": true,
     "antiBypass": false,
     "showLauncherIcon": false
