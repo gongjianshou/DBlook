@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "3.10.4",
-  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-3.10.4.apk",
-  "sha256": "6B75B80655210DCFF3AB5CC50FDD0DEF06DC0BACF4AB5626DCAD58413B3DD6DA",
-  "notes": "v3.10.4：亮屏时每分钟同步一次配置，息屏不同步；应用列表显示每个应用的剩余时间额度；更新后自动删除旧安装包。"
+  "versionCode": 42,
+  "versionName": "3.10.5",
+  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-3.10.5.apk",
+  "sha256": "7E7AFC6746A613A5C2FD014B19711EB56BFC93231CB05E938D6A3E26EFF69D97",
+  "notes": "v3.10.5：上传状态时附带今天每个应用的已用时长，家长端可以查看剩余额度。"
 }
