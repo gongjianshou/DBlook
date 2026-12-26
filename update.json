@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "3.10.2",
-  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-3.10.2.apk",
-  "sha256": "2A77CAE190E49E20F29BF867ED69DA1FB716F1CEAC1F42C0107611E181DFED10",
-  "notes": "v3.10.2：全部改用 GitHub；锁屏也能直接「立即同步配置」和「检查更新」，不需要密码。"
+  "versionCode": 40,
+  "versionName": "3.10.3",
+  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-3.10.3.apk",
+  "sha256": "40F1AE8DE64ABAB13D766C54428780F2325B1C6723BFD00B53D977CA63A60679",
+  "notes": "v3.10.3：孩子端「上传当前配置」现在同时写 dblock.json 和 dblock-state.json，孩子端改的设置（如浏览器使用时间）家长端能直接拉到，也不会被下次同步冲掉。"
 }
