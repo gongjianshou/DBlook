@@ -1,0 +1,7 @@
+{
+  "versionCode": 38,
+  "versionName": "3.10.1",
+  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-3.10.1.apk",
+  "sha256": "B0F8E6977814C1BBF5AAFA76CAF10100C664655548E2715DA9E36C11DF574A61",
+  "notes": "v3.10.1：改用 GitHub 仓库（Gitee 已被封禁），同时继续兼容 Gitee 地址；包含全机挂起时段和在线更新。"
+}
