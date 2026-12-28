@@ -2,9 +2,9 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-28 19:51:32",
+  "updatedAt": "2026-12-28 19:52:34",
   "config": {
-    "version": 6,
+    "version": 10,
     "intervalMinutes": 30,
     "whitelist": [
       "com.meizu.notepaper",
@@ -139,7 +139,12 @@
     },
     "freezeRules": [
       {
-        "days": 127,
+        "days": 79,
+        "start": 1200,
+        "end": 420
+      },
+      {
+        "days": 48,
         "start": 1260,
         "end": 540
       }
@@ -309,7 +314,7 @@
   "usage": {
     "com.ss.android.yumme.video": 10,
     "com.tencent.mm": 1,
-    "com.gaijingames.wtm": 3,
+    "com.gaijingames.wtm": 4,
     "com.android.browser": 10,
     "com.gaijingames.wtx": 1,
     "com.tencent.mf.uam": 10
