@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.0.3",
-  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-parent-2.0.3.apk",
-  "sha256": "6517056F8EA57ADF80132FC903BE65D631BB89BB6E77BF5C6EEE8F3C652CBF0D",
-  "notes": "v2.0.3：应用使用时间列表显示每个应用今日已用/限额/剩余分钟（数据来自孩子端上传的用量）。"
+  "versionCode": 8,
+  "versionName": "2.0.4",
+  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-parent-2.0.4.apk",
+  "sha256": "54AF302214338953F73A56257C761EE064A4CD88D1B4426E21FCCDF89DA532C5",
+  "notes": "v2.0.4：新增「一键挂起」「一键解除挂起」按钮，当天有效，第二天自动恢复。"
 }
