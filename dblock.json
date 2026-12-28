@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "intervalMinutes": 30,
   "whitelist": [
     "com.meizu.notepaper",
@@ -134,9 +134,9 @@
   },
   "freezeRules": [
     {
-      "days": 31,
+      "days": 79,
       "start": 1200,
-      "end": 360
+      "end": 420
     },
     {
       "days": 48,
