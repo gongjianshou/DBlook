@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "3.10.5",
-  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-3.10.5.apk",
-  "sha256": "7E7AFC6746A613A5C2FD014B19711EB56BFC93231CB05E938D6A3E26EFF69D97",
-  "notes": "v3.10.5：上传状态时附带今天每个应用的已用时长，家长端可以查看剩余额度。"
+  "versionCode": 43,
+  "versionName": "3.10.6",
+  "apk": "https://raw.githubusercontent.com/gongjianshou/DBlook/main/dblock-3.10.6.apk",
+  "sha256": "0482E3073DC175BC424D4870F7FB31A146BAD48E5710C468D53FC875C3C048AA",
+  "notes": "v3.10.6：支持家长端的「一键挂起 / 一键解除挂起」（当天有效，过期自动失效）。"
 }
