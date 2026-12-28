@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "intervalMinutes": 30,
   "whitelist": [
     "com.meizu.notepaper",
@@ -137,6 +137,11 @@
       "days": 31,
       "start": 1200,
       "end": 360
+    },
+    {
+      "days": 48,
+      "start": 1260,
+      "end": 540
     }
   ],
   "installBlock": true,
