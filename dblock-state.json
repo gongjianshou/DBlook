@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-29 19:03:53",
+  "updatedAt": "2026-12-29 19:04:54",
   "config": {
     "version": 11,
     "intervalMinutes": 30,
@@ -314,7 +314,7 @@
     }
   ],
   "usage": {
-    "com.ss.android.yumme.video": 8,
+    "com.ss.android.yumme.video": 9,
     "com.example.dblock": 0
   },
   "usageDate": "2026-12-29"
