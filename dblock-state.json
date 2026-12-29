@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-30 06:28:06",
+  "updatedAt": "2026-12-30 06:30:09",
   "config": {
     "version": 11,
     "intervalMinutes": 30,
@@ -314,7 +314,7 @@
     }
   ],
   "usage": {
-    "com.android.alarmclock": 2
+    "com.android.alarmclock": 3
   },
   "usageDate": "2026-12-30"
 }
