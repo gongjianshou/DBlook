@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-30 18:48:06",
+  "updatedAt": "2026-12-30 18:49:08",
   "config": {
     "version": 11,
     "intervalMinutes": 30,
@@ -316,7 +316,7 @@
   "usage": {
     "com.android.alarmclock": 5,
     "com.meizu.flyme.weather": 0,
-    "com.ss.android.yumme.video": 8,
+    "com.ss.android.yumme.video": 9,
     "com.tencent.mm": 0
   },
   "usageDate": "2026-12-30"
