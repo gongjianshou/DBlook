@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-31 22:28:02",
+  "updatedAt": "2027-01-01 04:00:06",
   "config": {
     "version": 11,
     "intervalMinutes": 30,
@@ -313,18 +313,6 @@
       "name": "高德地图"
     }
   ],
-  "usage": {
-    "com.android.alarmclock": 1,
-    "com.meizu.flyme.weather": 0,
-    "com.ss.android.yumme.video": 10,
-    "com.tencent.mm": 6,
-    "com.gaijingames.wtm": 10,
-    "com.android.calendar": 0,
-    "com.android.browser": 10,
-    "com.android.dialer": 0,
-    "com.android.mms": 0,
-    "com.gaijingames.wtx": 1,
-    "com.tencent.mf.uam": 10
-  },
-  "usageDate": "2026-12-31"
+  "usage": {},
+  "usageDate": "2027-01-01"
 }
