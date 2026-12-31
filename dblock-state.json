@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2026-12-31 18:08:16",
+  "updatedAt": "2026-12-31 18:09:18",
   "config": {
     "version": 11,
     "intervalMinutes": 30,
@@ -317,6 +317,7 @@
     "com.android.alarmclock": 1,
     "com.ss.android.yumme.video": 10,
     "com.tencent.mm": 0,
+    "com.gaijingames.wtm": 0,
     "com.android.calendar": 0,
     "com.gaijingames.wtx": 1,
     "com.tencent.mf.uam": 10
