@@ -2,9 +2,9 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2027-01-01 12:04:52",
+  "updatedAt": "2027-01-01 12:31:13",
   "config": {
-    "version": 11,
+    "version": 12,
     "intervalMinutes": 30,
     "whitelist": [
       "com.meizu.notepaper",
@@ -152,7 +152,7 @@
     "installBlock": true,
     "antiBypass": false,
     "showLauncherIcon": false,
-    "suspendDate": "2026-12-28",
+    "suspendDate": "2027-01-01",
     "pauseDate": ""
   },
   "apps": [
@@ -321,7 +321,7 @@
     "com.example.dblock": 1,
     "com.android.browser": 10,
     "com.gaijingames.wtx": 27,
-    "com.tencent.mf.uam": 5
+    "com.tencent.mf.uam": 7
   },
   "usageDate": "2027-01-01"
 }
