@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "intervalMinutes": 30,
   "whitelist": [
     "com.meizu.notepaper",
@@ -147,6 +147,6 @@
   "installBlock": true,
   "antiBypass": true,
   "showLauncherIcon": false,
-  "suspendDate": "2027-01-01",
-  "pauseDate": ""
+  "suspendDate": "",
+  "pauseDate": "2027-01-01"
 }
