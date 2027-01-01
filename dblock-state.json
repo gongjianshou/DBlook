@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2027-01-01 22:30:51",
+  "updatedAt": "2027-01-01 22:31:52",
   "config": {
     "version": 14,
     "intervalMinutes": 30,
@@ -319,7 +319,7 @@
     "com.ss.android.yumme.video": 10,
     "com.tencent.mm": 0,
     "com.gaijingames.wtm": 55,
-    "com.baidu.homework": 42,
+    "com.baidu.homework": 43,
     "com.example.dblock": 1,
     "com.android.browser": 10,
     "com.gaijingames.wtx": 46,
