@@ -2,9 +2,9 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2027-01-01 12:35:53",
+  "updatedAt": "2027-01-01 12:37:58",
   "config": {
-    "version": 12,
+    "version": 14,
     "intervalMinutes": 30,
     "whitelist": [
       "com.meizu.notepaper",
@@ -150,10 +150,10 @@
       }
     ],
     "installBlock": true,
-    "antiBypass": false,
+    "antiBypass": true,
     "showLauncherIcon": false,
-    "suspendDate": "2027-01-01",
-    "pauseDate": ""
+    "suspendDate": "",
+    "pauseDate": "2027-01-01"
   },
   "apps": [
     {
