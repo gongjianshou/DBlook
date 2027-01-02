@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2027-01-02 17:44:56",
+  "updatedAt": "2027-01-02 17:45:58",
   "config": {
     "version": 15,
     "intervalMinutes": 30,
@@ -321,7 +321,7 @@
   "usage": {
     "com.tencent.mm": 0,
     "com.meizu.media.gallery": 1,
-    "com.tencent.androidqqmail": 3,
+    "com.tencent.androidqqmail": 4,
     "com.meizu.customizecenter": 0,
     "com.android.mms": 0,
     "com.gaijingames.wtx": 30,
