@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2027-01-02 13:59:25",
+  "updatedAt": "2027-01-02 14:00:27",
   "config": {
     "version": 14,
     "intervalMinutes": 30,
@@ -316,7 +316,7 @@
   "usage": {
     "com.meizu.flyme.weather": 17,
     "com.ss.android.yumme.video": 10,
-    "com.gaijingames.wtm": 44,
+    "com.gaijingames.wtm": 45,
     "com.meizu.media.gallery": 1,
     "com.gaijingames.wtx": 30,
     "com.tencent.mf.uam": 60
