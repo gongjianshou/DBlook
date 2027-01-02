@@ -2,9 +2,9 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2027-01-02 17:39:48",
+  "updatedAt": "2027-01-02 17:40:49",
   "config": {
-    "version": 14,
+    "version": 15,
     "intervalMinutes": 30,
     "whitelist": [
       "com.meizu.notepaper",
@@ -12,6 +12,7 @@
       "com.tencent.mm",
       "com.meizu.flyme.calculator",
       "com.meizu.flyme.find",
+      "com.tencent.androidqqmail",
       "com.android.dialer",
       "com.gaijingames.wtx",
       "com.android.alarmclock",
@@ -322,7 +323,7 @@
     "com.ss.android.yumme.video": 10,
     "com.gaijingames.wtm": 60,
     "com.meizu.media.gallery": 1,
-    "com.android.browser": 52,
+    "com.android.browser": 53,
     "com.example.dblock": 0,
     "com.meizu.customizecenter": 0,
     "com.aitutor.hippo": 1,
