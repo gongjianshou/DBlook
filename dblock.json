@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "intervalMinutes": 30,
   "whitelist": [
     "com.meizu.notepaper",
@@ -33,7 +33,8 @@
     "com.baidu.homework",
     "com.meizu.sceneinfo",
     "com.aitutor.hippo",
-    "com.android.soundrecorder"
+    "com.android.soundrecorder",
+    "com.tencent.androidqqmail"
   ],
   "allowRules": {
     "com.gh.gamecenter": [
