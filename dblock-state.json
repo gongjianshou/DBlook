@@ -2,7 +2,7 @@
   "schema": 1,
   "device": "MEIZU 20",
   "deviceId": "ede0ba5d9505c7ec",
-  "updatedAt": "2027-01-02 09:26:22",
+  "updatedAt": "2027-01-02 09:27:24",
   "config": {
     "version": 14,
     "intervalMinutes": 30,
@@ -316,7 +316,7 @@
   "usage": {
     "com.ss.android.yumme.video": 10,
     "com.meizu.media.gallery": 1,
-    "com.gaijingames.wtx": 2
+    "com.gaijingames.wtx": 3
   },
   "usageDate": "2027-01-02"
 }
